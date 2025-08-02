@@ -1,0 +1,97 @@
+/* Contenedor principal */
+.procedimientos-lista {
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+  padding: 40px 20px;
+  font-family: 'Montserrat', sans-serif;
+  background: #f9fafa;
+}
+
+/* Cada procedimiento en formato tipo tarjeta */
+.procedimiento {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  padding: 30px 20px;
+  max-width: 1100px;
+  margin: 0 auto;
+  transition: transform 0.3s ease;
+}
+
+.procedimiento:hover {
+  transform: translateY(-6px);
+}
+
+/* Título del procedimiento */
+.procedimiento h2 {
+  text-align: center;
+  font-size: 2.2rem;
+  color: #0D47A1;
+  font-weight: 700;
+  margin-bottom: 20px;
+  font-family: 'Bruno Ace', sans-serif;
+}
+
+/* Carrusel horizontal */
+.custom-carousel {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  overflow-x: auto;
+  padding: 15px 10px;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+
+.custom-carousel::-webkit-scrollbar {
+  display: none;
+}
+
+.custom-carousel .procedimiento-img {
+  flex: 0 0 auto;
+  width: 260px;
+  height: 300px;
+  border-radius: 12px;
+  object-fit: cover;
+  scroll-snap-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.custom-carousel .procedimiento-img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Descripción */
+.procedimiento p {
+  text-align: center;
+  font-size: 1.1rem;
+  margin-top: 20px;
+  color: #444;
+  padding: 0 20px;
+  line-height: 1.6;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+  .custom-carousel .procedimiento-img {
+    width: 180px;
+    height: 220px;
+  }
+
+  .procedimiento h2 {
+    font-size: 1.6rem;
+  }
+
+  .procedimiento p {
+    font-size: 1rem;
+    padding: 0 10px;
+  }
+
+  .procedimiento {
+    padding: 20px 15px;
+  }
+}
+

@@ -1,0 +1,327 @@
+/* ==============================
+   GLOBAL RESET & BASE STYLES
+   ============================== */
+   *,
+   *::before,
+   *::after {
+     box-sizing: border-box;
+     margin: 0;
+     padding: 0;
+   }
+   html {
+     font-family: sans-serif;
+   }
+   body {
+     margin: 0;
+     padding: 0;
+   }
+   
+   /* ==============================
+      NAVBAR
+      ============================== */
+   .navbar {
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     background-color: #04A1BE;
+     padding: 20px 30px;
+     position: relative;
+     z-index: 1001;
+   }
+   .doctor-name {
+     font-family: 'Great Vibes', cursive;
+     font-size: 3rem !important; 
+     font-weight: bold;
+     color: white;
+   }
+   @media (max-width: 768px) {
+     .doctor-name {
+       font-size: 3rem !important; /* Ajuste para tablet */
+     }
+   }
+   
+   /* ==============================
+      TYPOGRAPHY
+      ============================== */
+   .card-title {
+     font-family: 'Bruno Ace', sans-serif;
+     font-size: 2rem;
+     font-weight: 700;
+     text-transform: uppercase;
+     margin: 0 0 16px;
+     color: #04A1BE;
+   }
+   .card-para {
+     font-size: 1.05rem;
+     opacity: 0.95;
+     line-height: 1.6;
+     color: #333;
+     max-width: 800px;
+     margin: 0 auto;
+   }
+   
+   /* ==============================
+      CAROUSEL BASE
+      ============================== */
+   .carousel-container {
+     width: 100vw;
+   }
+   .carousel-wrapper {
+     width: 100%;
+     overflow: hidden;
+   }
+   .carousel {
+     display: flex;
+     gap: 16px;
+     overflow-x: auto;
+     scroll-snap-type: x mandatory;
+     -webkit-overflow-scrolling: touch;
+     scroll-behavior: smooth;
+   }
+   .carousel::-webkit-scrollbar {
+     display: none;
+   }
+   .carousel-img {
+     flex: 0 0 100%;
+     width: 100%;
+     height: auto;
+     scroll-snap-align: center;
+     object-fit: contain;
+   }
+   @media (max-width: 768px) {
+     .carousel {
+       gap: 6px;
+     }
+   }
+   @media (max-width: 480px) {
+     .carousel {
+       gap: 4px;
+     }
+   }
+   
+   /* ==============================
+      SECCIÓN PROCEDIMIENTOS
+      ============================== */
+   .procedimientos .card-title {
+     margin: 40px 0 24px;
+     text-align: center;
+   }
+   .procedimientos .carousel-container {
+     margin: 16px 0 24px;
+   }
+   .procedimientos .carousel-wrapper {
+     padding: 0 15%;
+   }
+   #carousel-procedimientos {
+     display: grid;
+     grid-auto-flow: column;
+     grid-auto-columns: 70%;
+     grid-template-rows: auto auto;
+     gap: 16px 24px;
+     overflow-x: auto;
+     overflow-y: hidden;
+     scroll-snap-type: x mandatory;
+     -webkit-overflow-scrolling: touch;
+     scroll-behavior: smooth;
+   }
+   #carousel-procedimientos::-webkit-scrollbar {
+     display: none;
+   }
+   #carousel-procedimientos > .carousel-img {
+     grid-row: 1;
+     aspect-ratio: 1 / 1;
+     object-fit: contain;
+     border-radius: 12px;
+     opacity: 0.6;
+     transition: transform 0.3s ease, opacity 0.3s ease, box-shadow 0.3s ease;
+     margin-bottom: 16px;
+   }
+   #carousel-procedimientos > .carousel-desc {
+     grid-row: 2;
+     margin-top: 16px;
+     font-size: 1rem;
+     line-height: 1.4;
+     text-align: center;
+     color: #333;
+   }
+   #carousel-procedimientos > .carousel-img.active {
+     opacity: 1;
+     transform: scale(1.1);
+     z-index: 3;
+     box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+   }
+   @media (max-width: 768px) {
+     .procedimientos .card-title {
+       font-size: 1.6rem;
+     }
+   }
+   @media (max-width: 480px) {
+     .procedimientos .card-title {
+       font-size: 1.4rem;
+     }
+   }
+   
+   /* ==============================
+      SECCIÓN EXPERIENCIA
+      ============================== */
+   #experiencia {
+     width: 90%;
+     max-width: 1000px;
+     margin: 40px auto;
+     padding: 0 16px;
+     text-align: center;
+   }
+   
+   /* ==============================
+      SECCIÓN CONTACTO
+      ============================== */
+   .card-contacto {
+     width: 90%;
+     max-width: 1000px;
+     margin: 20px auto;
+     padding: 10px 15px;
+     background: linear-gradient(43deg, #04A1BE 0%, #0DC4BE 100%);
+     border-radius: 12px;
+     color: white;
+     text-align: center;
+     box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+   }
+   .card-contacto:hover {
+     transform: rotateY(10deg) rotateX(10deg) scale(1.03);
+     box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+   }
+   .card-contacto h2 {
+     font-family: 'Bruno Ace', sans-serif;
+     font-size: 2rem;
+     font-weight: 700;
+     text-transform: uppercase;
+     margin-bottom: 25px;
+   }
+   
+   /* ==============================
+      ICONOS CONTACTO
+      ============================== */
+   .social-contact {
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     flex-wrap: wrap;
+     gap: 15px;
+     margin-bottom: 15px;
+   }
+   .social-contact .card {
+     width: 60px;
+     height: 60px;
+     background: rgba(255, 255, 255, 0.6);
+     backdrop-filter: blur(6px);
+     border-radius: 12px;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+     transition: transform 0.3s ease, box-shadow 0.3s ease;
+   }
+   .social-contact .card:hover {
+     transform: scale(1.1);
+     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+   }
+   .social-contact .card i {
+     font-size: 48px;
+   }
+   .social-contact .fa-whatsapp {
+     color: #25D366;
+   }
+   .social-contact .fa-instagram {
+     color: #E1306C;
+   }
+   .social-contact .fa-envelope {
+     color: #0D47A1;
+   }
+   
+   /* ==============================
+      MAPA
+      ============================== */
+   .map_container {
+     margin-top: 20px;
+     display: flex;
+     justify-content: center;
+   }
+   .map_container iframe {
+     width: 100%;
+     max-width: 800px;
+     height: 300px;
+     border: none;
+     border-radius: 12px;
+     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+   }
+   @media (max-width: 768px) {
+     .map_container iframe {
+       height: 250px;
+     }
+   }
+   @media (max-width: 480px) {
+     .map_container iframe {
+       height: 200px;
+     }
+   }
+   
+   /* ==============================
+      FOOTER
+      ============================== */
+   footer {
+     text-align: center;
+     padding: 20px;
+     font-size: 0.9rem;
+     color: #555;
+     background-color: #f8f8f8;
+   }
+   @media (max-width: 480px) {
+     footer {
+       padding: 10px;
+       font-size: 0.8rem;
+     }
+   }
+   
+   /* ==============================
+      UNIFICAR TAMAÑOS DE TÍTULOS
+      ============================== */
+   .card-title,
+   .card-contacto h2 {
+     font-size: 2rem;
+   }
+   @media (max-width: 768px) {
+     .procedimientos .card-title,
+     .experiencia .card-title,
+     .card-contacto h2 {
+       font-size: 1.6rem;
+     }
+   }
+   @media (max-width: 480px) {
+     .procedimientos .card-title,
+     .experiencia .card-title,
+     .card-contacto h2 {
+       font-size: 1.4rem;
+     }
+   }
+   
+   /* ——————————————————————————
+   Tamaño unificado para “Experiencia Profesional”
+   —————————————————————————— */
+#experiencia .card-title {
+    font-size: 2rem !important;    /* mismo tamaño base que Procedimientos */
+  }
+  
+  /* Tablet (≤768px) */
+  @media (max-width: 768px) {
+    #experiencia .card-title {
+      font-size: 1.6rem !important;
+    }
+  }
+  
+  /* Móvil (≤480px) */
+  @media (max-width: 480px) {
+    #experiencia .card-title {
+      font-size: 1.4rem !important;
+    }
+  }
+  

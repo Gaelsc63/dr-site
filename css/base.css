@@ -1,0 +1,38 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f2f2f2;
+    color: #333;
+  }
+  
+  .doctor-name {
+    font-family: 'Great Vibes', cursive;
+    font-size: 3.3rem !important;  
+    text-align: center;
+    color: #0D47A1;
+    margin: 30px 0 20px 0;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+  }
+
+  .section {
+    padding: 20px;
+    max-width: 900px;
+    margin: auto;
+    background: white;
+    margin-top: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.05);
+  }
+  
+  footer {
+    text-align: center;
+    padding: 10px;
+    background: #e0e0e0;
+    margin-top: 30px;
+  }
+  

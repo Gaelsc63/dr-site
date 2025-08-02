@@ -1,0 +1,106 @@
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #04A1BE;
+    padding: 20px 30px;
+    position: relative;
+    z-index: 1001;
+  }
+  
+  .doctor-name {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: white;
+    margin: 0 auto;
+  }
+  
+  #menu-toggle {
+    cursor: pointer;
+    font-size: 28px;
+    color: white;
+    z-index: 1002;;
+  }
+
+  @media (max-width: 768px) {
+    .doctor-name {
+      font-size: 1rem; /* o ajusta a 1.2rem si lo prefieres un poco más grande */
+      text-align: center;
+      flex: 1;
+      order: 2;
+    }
+  }  
+  
+  .nav-links {
+    position: fixed;
+    top: 60px;
+    left: -250px;
+    width: 200px;
+    height: auto;
+    background-color: #0dc4be;
+    box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1);
+    transition: left 0.3s ease;
+    padding: 20px;
+    z-index: 1000;
+    list-style: none;
+    border-radius: 0 5px 5px 0;
+  }
+  
+  .nav-links.open {
+    left: 0;
+  }
+  
+  .nav-links li {
+    text-align: center;
+    padding: 10px;
+  }
+  
+  .nav-links li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  .submenu-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    color: #0dc4be;
+    background-color: #0d47a1;
+    cursor: pointer;
+  }
+  
+  .arrow-button {
+    transition: transform 0.3s ease;
+  }
+  
+  .submenu-header.open .arrow-button {
+    transform: rotate(180deg);
+  }
+  
+  .submenu {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+    background-color: #1976d2;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .submenu.expanded {
+    max-height: 500px;
+  }
+  
+  .submenu li {
+    padding: 10px;
+    border-top: 1px solid #1565c0;
+    color: white;
+    text-align: center;
+  }
+  
+  .submenu li:hover {
+    background-color: #1565c0;
+  }
+  
+  
